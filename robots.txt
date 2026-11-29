@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nuisible-express-34.fr/sitemap.xml
